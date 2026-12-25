@@ -16,7 +16,7 @@ concurrency:
 
 env:
   HUGO_VERSION: 0.129.0
-  SITE_URL: https://whi.tw
+  SITE_URL: https://tom.whi.tw
 
 jobs:
   build:
